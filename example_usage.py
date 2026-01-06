@@ -27,7 +27,7 @@ def example_basic_scan():
     robot_pose = np.array([3.0, 3.0, np.pi/4])  # x, y, theta
     
     # Perform scan
-    angles, distances, points = lidar.scan(robot_pose, env)
+    angles, distances, points, hit_mask = lidar.scan(robot_pose, env)
     
     print(f"Detected {len(points)} points")
     print(f"Distance range: {distances.min():.2f}m to {distances.max():.2f}m")
@@ -59,7 +59,7 @@ def example_feature_extraction():
     
     # Scan from a position
     robot_pose = np.array([7.0, 3.0, np.pi])
-    angles, distances, points = lidar.scan(robot_pose, env)
+    angles, distances, points, hit_mask = lidar.scan(robot_pose, env)
     
     # Extract features
     corners, edges = feature_extractor.extract_features(points, distances)
@@ -158,7 +158,7 @@ def example_custom_map():
     lidar = LiDARSimulator(num_rays=180, max_range=10.0, fov=180.0)
     robot_pose = np.array([5.0, 3.0, np.pi/2])
     
-    angles, distances, points = lidar.scan(robot_pose, env)
+    angles, distances, points, hit_mask = lidar.scan(robot_pose, env)
     
     vis = Visualizer(env)
     vis.update(

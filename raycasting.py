@@ -34,7 +34,7 @@ class LiDARSimulator:
     
     def scan(self, 
              pose: np.ndarray, 
-             environment: MapEnvironment) -> Tuple[np.ndarray, np.ndarray, np.ndarray]:
+             environment: MapEnvironment) -> Tuple[np.ndarray, np.ndarray, np.ndarray, np.ndarray]:
         """
         Perform a LiDAR scan from the given pose.
         
@@ -47,6 +47,7 @@ class LiDARSimulator:
                 - angles: Array of ray angles (radians)
                 - distances: Array of measured distances (meters)
                 - points: Nx2 array of detected points in global coordinates
+                - hit_mask: Boolean array indicating which rays hit obstacles (True = hit, False = max_range)
         """
         x, y, theta = pose
         origin = np.array([x, y])
@@ -57,6 +58,7 @@ class LiDARSimulator:
         
         distances = np.full(self.num_rays, self.max_range)
         points = []
+        hit_mask = np.zeros(self.num_rays, dtype=bool)  # Track which rays hit obstacles
         
         obstacles = environment.get_obstacles()
         
@@ -81,9 +83,11 @@ class LiDARSimulator:
             
             if closest_point is not None:
                 points.append(closest_point)
+                hit_mask[i] = True  # This ray hit an obstacle
             else:
                 # No intersection within max range
                 points.append(origin + ray_dir * self.max_range)
+                hit_mask[i] = False  # This ray didn't hit anything
         
         points = np.array(points)
         
@@ -97,7 +101,7 @@ class LiDARSimulator:
                 ray_dir = np.array([np.cos(angles[i]), np.sin(angles[i])])
                 points[i] = origin + ray_dir * distances[i]
         
-        return angles, distances, points
+        return angles, distances, points, hit_mask
     
     def _ray_segment_intersection(self,
                                    ray_origin: np.ndarray,
