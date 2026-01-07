@@ -40,3 +40,7 @@ Thumbs.db
 *.gif
 output/
 
+# Log files
+*.log
+lidar_hits_*.log
+
