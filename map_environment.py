@@ -26,39 +26,48 @@ class MapEnvironment:
         self._create_default_map()
     
     def _create_default_map(self):
-        """Create a default map with various obstacles."""
-        # Boundary walls
+        """Create a floor plan with multiple rooms."""
+        # Outer boundary walls
         self.add_obstacle((0, 0), (self.width, 0))  # Bottom
         self.add_obstacle((self.width, 0), (self.width, self.height))  # Right
         self.add_obstacle((self.width, self.height), (0, self.height))  # Top
         self.add_obstacle((0, self.height), (0, 0))  # Left
         
-        # Interior obstacles - creating an interesting environment
+        # Create a floor plan with rooms
         
-        # L-shaped obstacle (bottom left)
-        self.add_obstacle((1, 1), (3, 1))
-        self.add_obstacle((3, 1), (3, 3))
+        # Living room (bottom left) - large open space
+        self.add_obstacle((0, 4), (3.5, 4))  # Top wall of living room
         
-        # Rectangular room (top right)
-        self.add_obstacle((6, 6), (9, 6))
-        self.add_obstacle((9, 6), (9, 9))
-        self.add_obstacle((9, 9), (6, 9))
-        self.add_obstacle((6, 9), (6, 7.5))
+        # Kitchen (top left)
+        self.add_obstacle((3.5, 4), (3.5, 7))  # Right wall of kitchen
+        self.add_obstacle((3.5, 7), (1, 7))  # Top wall of kitchen (with opening)
         
-        # Central pillar
-        self.add_obstacle((4.5, 4.5), (5.5, 4.5))
-        self.add_obstacle((5.5, 4.5), (5.5, 5.5))
-        self.add_obstacle((5.5, 5.5), (4.5, 5.5))
-        self.add_obstacle((4.5, 5.5), (4.5, 4.5))
+        # Bedroom 1 (bottom right)
+        self.add_obstacle((6, 0), (6, 3.5))  # Left wall with door opening
+        self.add_obstacle((6, 4.5), (6, 5))  # Continued left wall
+        self.add_obstacle((6, 5), (10, 5))  # Top wall
         
-        # Diagonal wall
-        self.add_obstacle((2, 7), (4, 9))
+        # Bedroom 2 (top right)
+        self.add_obstacle((6, 5), (6, 8))  # Left wall with door opening
+        self.add_obstacle((6, 9), (6, 10))  # Continued left wall
         
-        # Small vertical wall
-        self.add_obstacle((7, 2), (7, 4))
+        # Bathroom (middle top)
+        self.add_obstacle((3.5, 7), (3.5, 10))  # Left wall of bathroom
+        self.add_obstacle((3.5, 7), (6, 7))  # Bottom wall of bathroom
         
-        # Small horizontal obstacle
-        self.add_obstacle((1.5, 5), (3.5, 5))
+        # Hallway walls
+        self.add_obstacle((3.5, 4), (6, 4))  # Horizontal hallway wall
+        
+        # Additional interior details
+        # Small closet in bedroom 1
+        self.add_obstacle((8, 1), (9, 1))  # Closet front
+        self.add_obstacle((9, 1), (9, 2))  # Closet side
+        
+        # Kitchen counter/island
+        self.add_obstacle((1.5, 5.5), (2.5, 5.5))
+        self.add_obstacle((2.5, 5.5), (2.5, 6.5))
+        self.add_obstacle((2.5, 6.5), (1.5, 6.5))
+        self.add_obstacle((1.5, 6.5), (1.5, 5.5))
     
     def add_obstacle(self, p1: Tuple[float, float], p2: Tuple[float, float]):
         """

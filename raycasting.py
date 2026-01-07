@@ -44,23 +44,23 @@ class LiDARSimulator:
             
         Returns:
             Tuple of:
-                - angles: Array of ray angles (radians)
-                - distances: Array of measured distances (meters)
-                - points: Nx2 array of detected points in global coordinates
+                - angles: Array of ALL ray angles (radians) for visualization
+                - distances: Array of ALL measured distances (meters) for visualization
+                - hit_data: List of tuples (angle, distance, point) for ONLY actual wall hits
         """
         x, y, theta = pose
         origin = np.array([x, y])
         
         # Generate ray angles relative to robot orientation
         start_angle = theta - self.fov / 2
-        angles = np.linspace(start_angle, start_angle + self.fov, self.num_rays)
+        all_angles = np.linspace(start_angle, start_angle + self.fov, self.num_rays)
         
-        distances = np.full(self.num_rays, self.max_range)
-        points = []
+        all_distances = []
+        hit_data = []  # List of (angle, distance, point) tuples for actual hits
         
         obstacles = environment.get_obstacles()
         
-        for i, angle in enumerate(angles):
+        for angle in all_angles:
             # Ray direction
             ray_dir = np.array([np.cos(angle), np.sin(angle)])
             
@@ -77,27 +77,30 @@ class LiDARSimulator:
                         min_dist = dist
                         closest_point = intersection
             
-            distances[i] = min_dist
+            # Add noise if specified
+            if self.noise_std > 0:
+                noise = np.random.normal(0, self.noise_std)
+                min_dist = max(0, min_dist + noise)
+                if closest_point is not None:
+                    # Update point based on noisy distance
+                    closest_point = origin + ray_dir * min_dist
             
+            # Store ALL distances (including max range for ray visualization)
+            all_distances.append(min_dist)
+            
+            # But only store data for actual hits (for logging and map building)
             if closest_point is not None:
-                points.append(closest_point)
-            else:
-                # No intersection within max range
-                points.append(origin + ray_dir * self.max_range)
+                hit_data.append({
+                    'angle': angle,
+                    'distance': min_dist,
+                    'point': closest_point
+                })
         
-        points = np.array(points)
+        # Convert to numpy arrays
+        angles = np.array(all_angles)  # All angles for ray visualization
+        distances = np.array(all_distances)  # All distances for ray visualization
         
-        # Add noise if specified
-        if self.noise_std > 0:
-            noise = np.random.normal(0, self.noise_std, distances.shape)
-            distances = np.maximum(0, distances + noise)
-            
-            # Update points based on noisy distances
-            for i in range(len(distances)):
-                ray_dir = np.array([np.cos(angles[i]), np.sin(angles[i])])
-                points[i] = origin + ray_dir * distances[i]
-        
-        return angles, distances, points
+        return angles, distances, hit_data
     
     def _ray_segment_intersection(self,
                                    ray_origin: np.ndarray,
