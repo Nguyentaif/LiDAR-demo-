@@ -33,13 +33,9 @@ class Visualizer:
         self.robot_direction = None
         self.lidar_rays = None
         self.lidar_points = None
-        self.lidar_points_history = None  # Historical points plot
         self.corner_markers = None
         self.edge_lines = None
         self.collision_indicator = None
-        
-        # Store all historical LiDAR points
-        self.all_lidar_points = []
         
     def setup_plot(self):
         """Set up the matplotlib plot."""
@@ -65,7 +61,7 @@ class Visualizer:
         
         for p1, p2 in obstacles:
             self.ax.plot([p1[0], p2[0]], [p1[1], p2[1]], 
-                        'k-', linewidth=2, solid_capstyle='round')
+                        'r-', linewidth=2, solid_capstyle='round')
     
     def create_legend(self):
         """Create a legend for the visualization."""
@@ -91,7 +87,6 @@ class Visualizer:
                lidar_angles: Optional[np.ndarray] = None,
                lidar_distances: Optional[np.ndarray] = None,
                lidar_points: Optional[np.ndarray] = None,
-               lidar_hit_mask: Optional[np.ndarray] = None,
                corners: Optional[np.ndarray] = None,
                edges: Optional[List[Tuple[np.ndarray, np.ndarray]]] = None,
                collision: bool = False,
@@ -120,27 +115,14 @@ class Visualizer:
         
         # Draw LiDAR data
         if lidar_points is not None and len(lidar_points) > 0:
-            # Add only hit points to history (points that actually hit obstacles)
-            if lidar_hit_mask is not None:
-                hit_points = lidar_points[lidar_hit_mask]
-                if len(hit_points) > 0:
-                    self.all_lidar_points.extend(hit_points.tolist())
-            else:
-                # Fallback: add all points if hit_mask not provided
-                self.all_lidar_points.extend(lidar_points.tolist())
-            
             # Draw rays (subsample for performance)
             if show_rays and lidar_angles is not None and lidar_distances is not None:
                 step = max(1, len(lidar_angles) // max_rays_display)
                 self._draw_lidar_rays(robot_pose, lidar_angles[::step], 
                                      lidar_distances[::step])
             
-            # Draw historical points (all previous scans)
-            if len(self.all_lidar_points) > 0:
-                self._draw_lidar_points_history()
-            
-            # Draw current detected points
-            self._draw_lidar_points(lidar_points, lidar_hit_mask)
+            # Draw detected points
+            self._draw_lidar_points(lidar_points)
         
         # Draw extracted features
         if corners is not None and len(corners) > 0:
@@ -169,7 +151,6 @@ class Visualizer:
             self.robot_direction,
             self.lidar_rays,
             self.lidar_points,
-            self.lidar_points_history,
             self.corner_markers,
             self.edge_lines,
             self.collision_indicator
@@ -219,37 +200,11 @@ class Visualizer:
                           alpha=0.3, zorder=3)
         self.lidar_rays = self.ax.add_collection(lc)
     
-    def _draw_lidar_points_history(self):
-        """Draw all historical LiDAR points."""
-        if len(self.all_lidar_points) > 0:
-            history_array = np.array(self.all_lidar_points)
-            self.lidar_points_history, = self.ax.plot(
-                history_array[:, 0], history_array[:, 1], 
-                'r.', markersize=2, alpha=0.4, 
-                zorder=3, label='Historical Points'
-            )
-    
-    def _draw_lidar_points(self, points: np.ndarray, hit_mask: Optional[np.ndarray] = None):
-        """Draw current detected LiDAR points."""
-        if hit_mask is not None and len(hit_mask) > 0:
-            # Draw hit points in red (brighter)
-            hit_points = points[hit_mask]
-            if len(hit_points) > 0:
-                self.ax.plot(hit_points[:, 0], hit_points[:, 1], 
-                           'r.', markersize=4, alpha=0.9, 
-                           zorder=4, label='Hit Points')
-            
-            # Draw non-hit points (max range) in lighter red/gray
-            miss_points = points[~hit_mask]
-            if len(miss_points) > 0:
-                self.ax.plot(miss_points[:, 0], miss_points[:, 1], 
-                           'r.', markersize=2, alpha=0.3, 
-                           zorder=3, label='Max Range')
-        else:
-            # Fallback: draw all points
-            self.lidar_points, = self.ax.plot(points[:, 0], points[:, 1], 
-                                              'r.', markersize=3, alpha=0.8, 
-                                              zorder=4)
+    def _draw_lidar_points(self, points: np.ndarray):
+        """Draw detected LiDAR points."""
+        self.lidar_points, = self.ax.plot(points[:, 0], points[:, 1], 
+                                          'r.', markersize=3, alpha=0.6, 
+                                          zorder=4)
     
     def _draw_corners(self, corners: np.ndarray):
         """Draw detected corners."""
@@ -278,11 +233,6 @@ class Visualizer:
         """
         self.fig.savefig(filename, dpi=150, bbox_inches='tight')
         print(f"Saved visualization to {filename}")
-    
-    def clear_point_history(self):
-        """Clear all historical LiDAR points."""
-        self.all_lidar_points = []
-        print("LiDAR point history cleared")
     
     def close(self):
         """Close the visualization."""

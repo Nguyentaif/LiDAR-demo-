@@ -12,7 +12,7 @@ class MapEnvironment:
     Represents a 2D environment with obstacles defined as line segments.
     """
     
-    def __init__(self, width: float = 10.0, height: float = 10.0):
+    def __init__(self, width: float = 20.0, height: float = 10.0):
         """
         Initialize the map environment.
         
@@ -26,39 +26,45 @@ class MapEnvironment:
         self._create_default_map()
     
     def _create_default_map(self):
-        """Create a default map with various obstacles."""
+        """Create a map matching the specified layout with rectangular obstacles and line segments."""
         # Boundary walls
         self.add_obstacle((0, 0), (self.width, 0))  # Bottom
         self.add_obstacle((self.width, 0), (self.width, self.height))  # Right
         self.add_obstacle((self.width, self.height), (0, self.height))  # Top
         self.add_obstacle((0, self.height), (0, 0))  # Left
         
-        # Interior obstacles - creating an interesting environment
+        # Solid rectangular obstacles
         
-        # L-shaped obstacle (bottom left)
-        self.add_obstacle((1, 1), (3, 1))
-        self.add_obstacle((3, 1), (3, 3))
+        # Top-left rectangle (wider than tall)
+        self.add_obstacle((1, 7), (4, 7))  # Top edge
+        self.add_obstacle((4, 7), (4, 8))  # Right edge
+        self.add_obstacle((4, 8), (1, 8))  # Bottom edge
+        self.add_obstacle((1, 8), (1, 7))  # Left edge
         
-        # Rectangular room (top right)
-        self.add_obstacle((6, 6), (9, 6))
-        self.add_obstacle((9, 6), (9, 9))
-        self.add_obstacle((9, 9), (6, 9))
-        self.add_obstacle((6, 9), (6, 7.5))
+        # Mid-right rectangle (roughly square)
+        self.add_obstacle((7, 4.5), (8.5, 4.5))  # Top edge
+        self.add_obstacle((8.5, 4.5), (8.5, 6))  # Right edge
+        self.add_obstacle((8.5, 6), (7, 6))  # Bottom edge
+        self.add_obstacle((7, 6), (7, 4.5))  # Left edge
         
-        # Central pillar
-        self.add_obstacle((4.5, 4.5), (5.5, 4.5))
-        self.add_obstacle((5.5, 4.5), (5.5, 5.5))
-        self.add_obstacle((5.5, 5.5), (4.5, 5.5))
-        self.add_obstacle((4.5, 5.5), (4.5, 4.5))
+        # Bottom-center rectangle (wider than tall)
+        self.add_obstacle((12.5,6), (17.5,6))  # Top edge
+        self.add_obstacle((17.5, 6), (17.5, 8))  # Right edge
+        self.add_obstacle((17.5, 8), (12.5, 8))  # Bottom edge
+        self.add_obstacle((12.5, 6), (12.5, 8))  # Left edge
         
-        # Diagonal wall
-        self.add_obstacle((2, 7), (4, 9))
+        # Line segment obstacles
         
-        # Small vertical wall
-        self.add_obstacle((7, 2), (7, 4))
+        # Top-center vertical line (extends down from top wall)
+        self.add_obstacle((10, self.height), (10, 10))
         
-        # Small horizontal obstacle
-        self.add_obstacle((1.5, 5), (3.5, 5))
+        # Mid-left horizontal line (extends right from left wall)
+        self.add_obstacle((0, 5), (2, 5))
+        
+        # Bottom-right vertical line (extends up from bottom wall)
+        self.add_obstacle((7.5, 0), (7.5, 2))
+        
+        
     
     def add_obstacle(self, p1: Tuple[float, float], p2: Tuple[float, float]):
         """

@@ -1,0 +1,13 @@
+LiDAR Hit Log
+Started: 2026-01-07 21:12:24
+Format: [Timestamp] Robot Pose (x, y, theta) | Ray Angle | Distance | Hit Point (x, y)
+
+--- Scan at 2026-01-07 21:12:24.912 ---
+Robot Pose: x=5.000m, y=5.000m, theta=0.0°
+Total Hits: 4
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= -45.00° | Distance=0.722m | Point=(5.510, 4.490)
+  Hit #  2: Angle= -27.00° | Distance=1.113m | Point=(5.992, 4.495)
+  Hit #  3: Angle=  27.00° | Distance=1.096m | Point=(5.977, 5.498)
+  Hit #  4: Angle=  45.00° | Distance=0.714m | Point=(5.505, 5.505)
+

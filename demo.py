@@ -7,7 +7,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 from map_environment import MapEnvironment
 from raycasting import LiDARSimulator
-#from feature_extraction import FeatureExtractor
+from feature_extraction import FeatureExtractor
 from collision_detection import CollisionDetector
 from visualization import InteractiveVisualizer
 
@@ -20,7 +20,7 @@ class PerceptionDemo:
     def __init__(self):
         """Initialize the perception demo."""
         # Create environment
-        self.environment = MapEnvironment(width=10.0, height=10.0)
+        self.environment = MapEnvironment(width=20.0, height=15.0)
         
         # Initialize robot state
         self.robot_pose = np.array([5.0, 5.0, 0.0])  # [x, y, theta]
@@ -28,18 +28,18 @@ class PerceptionDemo:
         
         # Initialize sensors and detectors
         self.lidar = LiDARSimulator(
-            num_rays=6,
-            max_range=2.0,
-            fov=120.0,
+            num_rays=360,
+            max_range=10.0,
+            fov=360.0,
             noise_std=0.01
         )
         
-        #self.feature_extractor = FeatureExtractor(
-        #    corner_threshold=0.3,
-        #    edge_distance_threshold=0.1,
-        #    edge_min_points=5,
-        #    discontinuity_threshold=0.5
-        #)
+        self.feature_extractor = FeatureExtractor(
+            corner_threshold=0.3,
+            edge_distance_threshold=0.1,
+            edge_min_points=5,
+            discontinuity_threshold=0.5
+        )
         
         self.collision_detector = CollisionDetector(
             robot_radius=self.robot_radius
@@ -53,7 +53,6 @@ class PerceptionDemo:
         self.show_rays = True
         self.auto_rotate = False
         self.rotation_speed = 0.05  # radians per frame
-        self.auto_rotate_timer = None  # Timer for auto-rotation
         
         # Connect keyboard events
         self.visualizer.fig.canvas.mpl_connect('key_press_event', self.on_key_press)
@@ -62,9 +61,9 @@ class PerceptionDemo:
         print("2D Environment Perception Demo")
         print("=" * 60)
         print("\nControls:")
+        print("  - Click on the map to move the robot")
         print("  - Press 'r' to toggle ray visualization")
         print("  - Press 'a' to toggle auto-rotation")
-        print("  - Press 'c' to clear LiDAR point history")
         print("  - Press arrow keys to move robot manually")
         print("  - Press 'q' to quit")
         print("\nFeatures:")
@@ -130,9 +129,6 @@ class PerceptionDemo:
             print(f"Auto-rotation: {'ON' if self.auto_rotate else 'OFF'}")
             if self.auto_rotate:
                 self.start_auto_rotation()
-        elif event.key == 'c':
-            self.visualizer.clear_point_history()
-            self.update()
         elif event.key in ['up', 'down', 'left', 'right']:
             self.move_robot(event.key)
     
@@ -181,45 +177,24 @@ class PerceptionDemo:
     def start_auto_rotation(self):
         """Start automatic rotation animation."""
         if not self.auto_rotate:
-            # Stop timer if auto-rotate is disabled
-            if self.auto_rotate_timer is not None:
-                self.auto_rotate_timer.stop()
-                self.auto_rotate_timer = None
             return
         
-        # Rotate robot
         self.robot_pose[2] += self.rotation_speed
         self.robot_pose[2] = self.robot_pose[2] % (2 * np.pi)
         self.update()
         
-        # Schedule next rotation using timer (avoids recursion)
+        # Schedule next rotation
         if self.auto_rotate:
-            import matplotlib
-            if self.auto_rotate_timer is None:
-                self.auto_rotate_timer = self.visualizer.fig.canvas.new_timer(
-                    interval=50  # 50ms = ~20 FPS
-                )
-                self.auto_rotate_timer.add_callback(self.start_auto_rotation)
-                self.auto_rotate_timer.start()
+            self.visualizer.fig.canvas.mpl_connect('draw_event', 
+                lambda event: self.start_auto_rotation())
     
     def update(self):
         """Update all sensors and visualization."""
         # Perform LiDAR scan
         angles, distances, points, hit_mask = self.lidar.scan(self.robot_pose, self.environment)
         
-        # Log ray hits in real-time
-        num_hits = np.sum(hit_mask)
-        if num_hits > 0:
-            hit_distances = distances[hit_mask]
-            hit_angles_deg = np.rad2deg(angles[hit_mask])
-            hit_points = points[hit_mask]
-            
-            print(f"\nRAY HITS DETECTED: {num_hits}/{len(angles)} rays hit obstacles")
-            for i, (angle_deg, dist, point) in enumerate(zip(hit_angles_deg, hit_distances, hit_points)):
-                print(f"   Ray {i+1}: Angle={angle_deg:6.1f}° | Distance={dist:5.2f}m | Hit at ({point[0]:5.2f}, {point[1]:5.2f})")
-        
         # Extract features
-        #corners, edges = self.feature_extractor.extract_features(points, distances)
+        corners, edges = self.feature_extractor.extract_features(points, distances)
         
         # Check collision
         collision, penetration = self.collision_detector.check_collision(
@@ -236,17 +211,16 @@ class PerceptionDemo:
             lidar_angles=angles,
             lidar_distances=distances,
             lidar_points=points,
-            lidar_hit_mask=hit_mask,
-            #corners=corners,
-            #edges=edges,
+            corners=corners,
+            edges=edges,
             collision=collision,
             show_rays=self.show_rays,
             max_rays_display=180
         )
         
         # Print statistics
-        print(f"Scan Summary: {len(points)} total points | "
-              f"{num_hits} hits | {len(points) - num_hits} max-range | "
+        print(f"Scan: {len(points)} points | "
+              f"Features: {len(corners)} corners, {len(edges)} edges | "
               f"Status: {'COLLISION' if collision else 'Safe'}")
     
     def run(self):

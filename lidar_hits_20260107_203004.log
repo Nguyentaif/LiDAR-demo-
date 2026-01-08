@@ -1,0 +1,994 @@
+LiDAR Hit Log
+Started: 2026-01-07 20:30:04
+Format: [Timestamp] Robot Pose (x, y, theta) | Ray Angle | Distance | Hit Point (x, y)
+
+--- Scan at 2026-01-07 20:30:05.225 ---
+Robot Pose: x=5.000m, y=5.000m, theta=0.0°
+Total Hits: 5
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= -45.00° | Distance=1.414m | Point=(6.000, 4.000)
+  Hit #  2: Angle=  -9.00° | Distance=0.998m | Point=(5.986, 4.844)
+  Hit #  3: Angle=   9.00° | Distance=1.010m | Point=(5.998, 5.158)
+  Hit #  4: Angle=  27.00° | Distance=1.130m | Point=(6.006, 5.513)
+  Hit #  5: Angle=  45.00° | Distance=1.404m | Point=(5.993, 5.993)
+
+
+--- Scan at 2026-01-07 20:30:05.997 ---
+Robot Pose: x=5.000m, y=5.200m, theta=90.0°
+Total Hits: 3
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=  45.00° | Distance=1.402m | Point=(5.991, 6.191)
+  Hit #  2: Angle=  81.00° | Distance=1.824m | Point=(5.285, 7.001)
+  Hit #  3: Angle=  99.00° | Distance=1.809m | Point=(4.717, 6.986)
+
+
+--- Scan at 2026-01-07 20:30:06.338 ---
+Robot Pose: x=5.200m, y=5.200m, theta=0.0°
+Total Hits: 5
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= -27.00° | Distance=0.886m | Point=(5.990, 4.798)
+  Hit #  2: Angle=  -9.00° | Distance=0.813m | Point=(6.003, 5.073)
+  Hit #  3: Angle=   9.00° | Distance=0.803m | Point=(5.993, 5.326)
+  Hit #  4: Angle=  27.00° | Distance=0.897m | Point=(5.999, 5.607)
+  Hit #  5: Angle=  45.00° | Distance=1.131m | Point=(6.000, 6.000)
+
+
+--- Scan at 2026-01-07 20:30:06.647 ---
+Robot Pose: x=5.400m, y=5.200m, theta=0.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= -45.00° | Distance=0.849m | Point=(6.000, 4.600)
+  Hit #  2: Angle= -27.00° | Distance=0.682m | Point=(6.007, 4.890)
+  Hit #  3: Angle=  -9.00° | Distance=0.595m | Point=(5.987, 5.107)
+  Hit #  4: Angle=   9.00° | Distance=0.593m | Point=(5.986, 5.293)
+  Hit #  5: Angle=  27.00° | Distance=0.673m | Point=(6.000, 5.506)
+  Hit #  6: Angle=  45.00° | Distance=0.839m | Point=(5.994, 5.794)
+
+
+--- Scan at 2026-01-07 20:30:06.880 ---
+Robot Pose: x=5.600m, y=5.200m, theta=0.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= -45.00° | Distance=0.565m | Point=(6.000, 4.800)
+  Hit #  2: Angle= -27.00° | Distance=0.454m | Point=(6.005, 4.994)
+  Hit #  3: Angle=  -9.00° | Distance=0.397m | Point=(5.992, 5.138)
+  Hit #  4: Angle=   9.00° | Distance=0.420m | Point=(6.015, 5.266)
+  Hit #  5: Angle=  27.00° | Distance=0.457m | Point=(6.007, 5.407)
+  Hit #  6: Angle=  45.00° | Distance=0.572m | Point=(6.004, 5.604)
+
+
+--- Scan at 2026-01-07 20:30:07.153 ---
+Robot Pose: x=5.400m, y=5.200m, theta=180.0°
+Total Hits: 3
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= 171.00° | Distance=1.937m | Point=(3.487, 5.503)
+  Hit #  2: Angle= 189.00° | Distance=1.904m | Point=(3.519, 4.902)
+  Hit #  3: Angle= 225.00° | Distance=1.705m | Point=(4.194, 3.994)
+
+
+--- Scan at 2026-01-07 20:30:07.357 ---
+Robot Pose: x=5.200m, y=5.200m, theta=180.0°
+Total Hits: 5
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= 153.00° | Distance=1.902m | Point=(3.505, 6.064)
+  Hit #  2: Angle= 171.00° | Distance=1.732m | Point=(3.490, 5.471)
+  Hit #  3: Angle= 189.00° | Distance=1.716m | Point=(3.506, 4.932)
+  Hit #  4: Angle= 207.00° | Distance=1.917m | Point=(3.492, 4.329)
+  Hit #  5: Angle= 225.00° | Distance=1.678m | Point=(4.014, 4.014)
+
+
+--- Scan at 2026-01-07 20:30:07.535 ---
+Robot Pose: x=5.000m, y=5.200m, theta=180.0°
+Total Hits: 5
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= 153.00° | Distance=1.675m | Point=(3.507, 5.961)
+  Hit #  2: Angle= 171.00° | Distance=1.537m | Point=(3.482, 5.440)
+  Hit #  3: Angle= 189.00° | Distance=1.522m | Point=(3.497, 4.962)
+  Hit #  4: Angle= 207.00° | Distance=1.677m | Point=(3.506, 4.439)
+  Hit #  5: Angle= 225.00° | Distance=1.694m | Point=(3.802, 4.002)
+
+
+--- Scan at 2026-01-07 20:30:07.711 ---
+Robot Pose: x=4.800m, y=5.200m, theta=180.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= 135.00° | Distance=1.850m | Point=(3.492, 6.508)
+  Hit #  2: Angle= 153.00° | Distance=1.445m | Point=(3.513, 5.856)
+  Hit #  3: Angle= 171.00° | Distance=1.315m | Point=(3.501, 5.406)
+  Hit #  4: Angle= 189.00° | Distance=1.313m | Point=(3.503, 4.995)
+  Hit #  5: Angle= 207.00° | Distance=1.461m | Point=(3.499, 4.537)
+  Hit #  6: Angle= 225.00° | Distance=1.681m | Point=(3.612, 4.012)
+
+
+--- Scan at 2026-01-07 20:30:07.920 ---
+Robot Pose: x=4.600m, y=5.200m, theta=180.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= 135.00° | Distance=1.553m | Point=(3.502, 6.298)
+  Hit #  2: Angle= 153.00° | Distance=1.239m | Point=(3.496, 5.762)
+  Hit #  3: Angle= 171.00° | Distance=1.131m | Point=(3.483, 5.377)
+  Hit #  4: Angle= 189.00° | Distance=1.116m | Point=(3.498, 5.025)
+  Hit #  5: Angle= 207.00° | Distance=1.227m | Point=(3.506, 4.643)
+  Hit #  6: Angle= 225.00° | Distance=1.566m | Point=(3.493, 4.093)
+
+
+--- Scan at 2026-01-07 20:30:08.115 ---
+Robot Pose: x=4.400m, y=5.200m, theta=180.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= 135.00° | Distance=1.270m | Point=(3.502, 6.098)
+  Hit #  2: Angle= 153.00° | Distance=0.998m | Point=(3.511, 5.653)
+  Hit #  3: Angle= 171.00° | Distance=0.901m | Point=(3.510, 5.341)
+  Hit #  4: Angle= 189.00° | Distance=0.906m | Point=(3.505, 5.058)
+  Hit #  5: Angle= 207.00° | Distance=1.017m | Point=(3.493, 4.738)
+  Hit #  6: Angle= 225.00° | Distance=1.270m | Point=(3.502, 4.302)
+
+
+--- Scan at 2026-01-07 20:30:08.322 ---
+Robot Pose: x=4.200m, y=5.200m, theta=180.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= 135.00° | Distance=1.001m | Point=(3.492, 5.908)
+  Hit #  2: Angle= 153.00° | Distance=0.778m | Point=(3.507, 5.553)
+  Hit #  3: Angle= 171.00° | Distance=0.698m | Point=(3.511, 5.309)
+  Hit #  4: Angle= 189.00° | Distance=0.713m | Point=(3.496, 5.088)
+  Hit #  5: Angle= 207.00° | Distance=0.774m | Point=(3.510, 4.849)
+  Hit #  6: Angle= 225.00° | Distance=0.986m | Point=(3.503, 4.503)
+
+
+--- Scan at 2026-01-07 20:30:08.584 ---
+Robot Pose: x=4.200m, y=5.400m, theta=90.0°
+Total Hits: 5
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=  63.00° | Distance=1.793m | Point=(5.014, 6.997)
+  Hit #  2: Angle=  81.00° | Distance=1.626m | Point=(4.454, 7.006)
+  Hit #  3: Angle=  99.00° | Distance=1.614m | Point=(3.948, 6.994)
+  Hit #  4: Angle= 117.00° | Distance=1.540m | Point=(3.501, 6.772)
+  Hit #  5: Angle= 135.00° | Distance=0.967m | Point=(3.516, 6.084)
+
+
+--- Scan at 2026-01-07 20:30:08.758 ---
+Robot Pose: x=4.200m, y=5.600m, theta=90.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=  45.00° | Distance=1.978m | Point=(5.599, 6.999)
+  Hit #  2: Angle=  63.00° | Distance=1.560m | Point=(4.908, 6.990)
+  Hit #  3: Angle=  81.00° | Distance=1.428m | Point=(4.423, 7.011)
+  Hit #  4: Angle=  99.00° | Distance=1.414m | Point=(3.979, 6.997)
+  Hit #  5: Angle= 117.00° | Distance=1.560m | Point=(3.492, 6.990)
+  Hit #  6: Angle= 135.00° | Distance=0.982m | Point=(3.506, 6.294)
+
+
+--- Scan at 2026-01-07 20:30:08.949 ---
+Robot Pose: x=4.200m, y=5.800m, theta=90.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=  45.00° | Distance=1.692m | Point=(5.396, 6.996)
+  Hit #  2: Angle=  63.00° | Distance=1.335m | Point=(4.806, 6.990)
+  Hit #  3: Angle=  81.00° | Distance=1.226m | Point=(4.392, 7.011)
+  Hit #  4: Angle=  99.00° | Distance=1.216m | Point=(4.010, 7.001)
+  Hit #  5: Angle= 117.00° | Distance=1.359m | Point=(3.583, 7.011)
+  Hit #  6: Angle= 135.00° | Distance=1.003m | Point=(3.491, 6.509)
+
+
+--- Scan at 2026-01-07 20:30:09.151 ---
+Robot Pose: x=4.200m, y=6.000m, theta=90.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=  45.00° | Distance=1.423m | Point=(5.206, 7.006)
+  Hit #  2: Angle=  63.00° | Distance=1.122m | Point=(4.709, 7.000)
+  Hit #  3: Angle=  81.00° | Distance=1.012m | Point=(4.358, 7.000)
+  Hit #  4: Angle=  99.00° | Distance=1.023m | Point=(4.040, 7.011)
+  Hit #  5: Angle= 117.00° | Distance=1.111m | Point=(3.695, 6.990)
+  Hit #  6: Angle= 135.00° | Distance=0.988m | Point=(3.501, 6.699)
+
+
+--- Scan at 2026-01-07 20:30:09.349 ---
+Robot Pose: x=4.200m, y=6.200m, theta=90.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=  45.00° | Distance=1.143m | Point=(5.009, 7.009)
+  Hit #  2: Angle=  63.00° | Distance=0.908m | Point=(4.612, 7.009)
+  Hit #  3: Angle=  81.00° | Distance=0.831m | Point=(4.330, 7.020)
+  Hit #  4: Angle=  99.00° | Distance=0.809m | Point=(4.073, 6.999)
+  Hit #  5: Angle= 117.00° | Distance=0.901m | Point=(3.791, 7.003)
+  Hit #  6: Angle= 135.00° | Distance=0.974m | Point=(3.511, 6.889)
+
+
+--- Scan at 2026-01-07 20:30:09.580 ---
+Robot Pose: x=4.200m, y=6.400m, theta=90.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=  45.00° | Distance=0.838m | Point=(4.793, 6.993)
+  Hit #  2: Angle=  63.00° | Distance=0.673m | Point=(4.506, 7.000)
+  Hit #  3: Angle=  81.00° | Distance=0.603m | Point=(4.294, 6.996)
+  Hit #  4: Angle=  99.00° | Distance=0.615m | Point=(4.104, 7.008)
+  Hit #  5: Angle= 117.00° | Distance=0.675m | Point=(3.894, 7.001)
+  Hit #  6: Angle= 135.00° | Distance=0.836m | Point=(3.609, 6.991)
+
+
+--- Scan at 2026-01-07 20:30:09.802 ---
+Robot Pose: x=4.200m, y=6.600m, theta=90.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=  45.00° | Distance=0.562m | Point=(4.597, 6.997)
+  Hit #  2: Angle=  63.00° | Distance=0.443m | Point=(4.401, 6.995)
+  Hit #  3: Angle=  81.00° | Distance=0.390m | Point=(4.261, 6.985)
+  Hit #  4: Angle=  99.00° | Distance=0.408m | Point=(4.136, 7.003)
+  Hit #  5: Angle= 117.00° | Distance=0.449m | Point=(3.996, 7.000)
+  Hit #  6: Angle= 135.00° | Distance=0.599m | Point=(3.777, 7.023)
+
+
+--- Scan at 2026-01-07 20:30:09.973 ---
+Robot Pose: x=4.400m, y=6.600m, theta=0.0°
+Total Hits: 5
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= -27.00° | Distance=1.781m | Point=(5.987, 5.792)
+  Hit #  2: Angle=  -9.00° | Distance=1.621m | Point=(6.001, 6.346)
+  Hit #  3: Angle=   9.00° | Distance=1.601m | Point=(5.981, 6.850)
+  Hit #  4: Angle=  27.00° | Distance=0.880m | Point=(5.184, 7.000)
+  Hit #  5: Angle=  45.00° | Distance=0.570m | Point=(4.803, 7.003)
+
+
+--- Scan at 2026-01-07 20:30:10.234 ---
+Robot Pose: x=4.600m, y=6.600m, theta=0.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= -45.00° | Distance=1.971m | Point=(5.994, 5.206)
+  Hit #  2: Angle= -27.00° | Distance=1.568m | Point=(5.997, 5.888)
+  Hit #  3: Angle=  -9.00° | Distance=1.419m | Point=(6.002, 6.378)
+  Hit #  4: Angle=   9.00° | Distance=1.429m | Point=(6.011, 6.824)
+  Hit #  5: Angle=  27.00° | Distance=0.891m | Point=(5.394, 7.005)
+  Hit #  6: Angle=  45.00° | Distance=0.561m | Point=(4.997, 6.997)
+
+
+--- Scan at 2026-01-07 20:30:10.456 ---
+Robot Pose: x=4.800m, y=6.600m, theta=0.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= -45.00° | Distance=1.696m | Point=(5.999, 5.401)
+  Hit #  2: Angle= -27.00° | Distance=1.358m | Point=(6.010, 5.983)
+  Hit #  3: Angle=  -9.00° | Distance=1.213m | Point=(5.998, 6.410)
+  Hit #  4: Angle=   9.00° | Distance=1.215m | Point=(6.000, 6.790)
+  Hit #  5: Angle=  27.00° | Distance=0.875m | Point=(5.579, 6.997)
+  Hit #  6: Angle=  45.00° | Distance=0.559m | Point=(5.195, 6.995)
+
+
+--- Scan at 2026-01-07 20:30:10.687 ---
+Robot Pose: x=5.000m, y=6.600m, theta=0.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= -45.00° | Distance=1.412m | Point=(5.999, 5.601)
+  Hit #  2: Angle= -27.00° | Distance=1.115m | Point=(5.993, 6.094)
+  Hit #  3: Angle=  -9.00° | Distance=0.996m | Point=(5.984, 6.444)
+  Hit #  4: Angle=   9.00° | Distance=1.015m | Point=(6.002, 6.759)
+  Hit #  5: Angle=  27.00° | Distance=0.892m | Point=(5.795, 7.005)
+  Hit #  6: Angle=  45.00° | Distance=0.579m | Point=(5.409, 7.009)
+
+
+--- Scan at 2026-01-07 20:30:10.912 ---
+Robot Pose: x=5.200m, y=6.600m, theta=0.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= -45.00° | Distance=1.132m | Point=(6.001, 5.799)
+  Hit #  2: Angle= -27.00° | Distance=0.888m | Point=(5.991, 6.197)
+  Hit #  3: Angle=  -9.00° | Distance=0.821m | Point=(6.011, 6.472)
+  Hit #  4: Angle=   9.00° | Distance=0.800m | Point=(5.990, 6.725)
+  Hit #  5: Angle=  27.00° | Distance=0.870m | Point=(5.976, 6.995)
+  Hit #  6: Angle=  45.00° | Distance=0.555m | Point=(5.592, 6.992)
+
+
+--- Scan at 2026-01-07 20:30:11.116 ---
+Robot Pose: x=5.400m, y=6.600m, theta=0.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= -45.00° | Distance=0.851m | Point=(6.002, 5.998)
+  Hit #  2: Angle= -27.00° | Distance=0.654m | Point=(5.983, 6.303)
+  Hit #  3: Angle=  -9.00° | Distance=0.601m | Point=(5.993, 6.506)
+  Hit #  4: Angle=   9.00° | Distance=0.594m | Point=(5.987, 6.693)
+  Hit #  5: Angle=  27.00° | Distance=0.677m | Point=(6.003, 6.907)
+  Hit #  6: Angle=  45.00° | Distance=0.564m | Point=(5.799, 6.999)
+
+
+--- Scan at 2026-01-07 20:30:11.357 ---
+Robot Pose: x=5.400m, y=6.400m, theta=-90.0°
+Total Hits: 2
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= -63.00° | Distance=1.328m | Point=(6.003, 5.217)
+  Hit #  2: Angle= -45.00° | Distance=0.846m | Point=(5.998, 5.802)
+
+
+--- Scan at 2026-01-07 20:30:11.559 ---
+Robot Pose: x=5.400m, y=6.200m, theta=-90.0°
+Total Hits: 2
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= -63.00° | Distance=1.326m | Point=(6.002, 5.019)
+  Hit #  2: Angle= -45.00° | Distance=0.855m | Point=(6.004, 5.596)
+
+
+--- Scan at 2026-01-07 20:30:11.736 ---
+Robot Pose: x=5.400m, y=6.000m, theta=-90.0°
+Total Hits: 2
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= -63.00° | Distance=1.340m | Point=(6.008, 4.806)
+  Hit #  2: Angle= -45.00° | Distance=0.854m | Point=(6.004, 5.396)
+
+
+--- Scan at 2026-01-07 20:30:11.937 ---
+Robot Pose: x=5.400m, y=5.800m, theta=-90.0°
+Total Hits: 4
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= -99.00° | Distance=1.833m | Point=(5.113, 3.990)
+  Hit #  2: Angle= -81.00° | Distance=1.820m | Point=(5.685, 4.002)
+  Hit #  3: Angle= -63.00° | Distance=1.340m | Point=(6.008, 4.606)
+  Hit #  4: Angle= -45.00° | Distance=0.848m | Point=(6.000, 5.200)
+
+
+--- Scan at 2026-01-07 20:30:12.144 ---
+Robot Pose: x=5.400m, y=5.600m, theta=-90.0°
+Total Hits: 4
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=-117.00° | Distance=1.802m | Point=(4.582, 3.994)
+  Hit #  2: Angle= -99.00° | Distance=1.604m | Point=(5.149, 4.016)
+  Hit #  3: Angle= -81.00° | Distance=1.625m | Point=(5.654, 3.995)
+  Hit #  4: Angle= -45.00° | Distance=0.860m | Point=(6.008, 4.992)
+
+
+--- Scan at 2026-01-07 20:30:12.343 ---
+Robot Pose: x=5.400m, y=5.400m, theta=-90.0°
+Total Hits: 5
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=-135.00° | Distance=1.975m | Point=(4.004, 4.004)
+  Hit #  2: Angle=-117.00° | Distance=1.562m | Point=(4.691, 4.008)
+  Hit #  3: Angle= -99.00° | Distance=1.438m | Point=(5.175, 3.980)
+  Hit #  4: Angle= -81.00° | Distance=1.429m | Point=(5.623, 3.989)
+  Hit #  5: Angle= -45.00° | Distance=0.859m | Point=(6.008, 4.792)
+
+
+--- Scan at 2026-01-07 20:30:12.536 ---
+Robot Pose: x=5.400m, y=5.200m, theta=-90.0°
+Total Hits: 5
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=-135.00° | Distance=1.681m | Point=(4.212, 4.012)
+  Hit #  2: Angle=-117.00° | Distance=1.355m | Point=(4.785, 3.992)
+  Hit #  3: Angle= -99.00° | Distance=1.210m | Point=(5.211, 4.005)
+  Hit #  4: Angle= -81.00° | Distance=1.228m | Point=(5.592, 3.987)
+  Hit #  5: Angle= -45.00° | Distance=0.861m | Point=(6.008, 4.592)
+
+
+--- Scan at 2026-01-07 20:30:12.733 ---
+Robot Pose: x=5.400m, y=5.000m, theta=-90.0°
+Total Hits: 5
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=-135.00° | Distance=1.414m | Point=(4.400, 4.000)
+  Hit #  2: Angle=-117.00° | Distance=1.120m | Point=(4.891, 4.002)
+  Hit #  3: Angle= -99.00° | Distance=0.999m | Point=(5.244, 4.014)
+  Hit #  4: Angle= -81.00° | Distance=0.998m | Point=(5.556, 4.014)
+  Hit #  5: Angle= -63.00° | Distance=1.117m | Point=(5.907, 4.005)
+
+
+--- Scan at 2026-01-07 20:30:12.906 ---
+Robot Pose: x=5.400m, y=4.800m, theta=-90.0°
+Total Hits: 5
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=-135.00° | Distance=1.134m | Point=(4.598, 3.998)
+  Hit #  2: Angle=-117.00° | Distance=0.895m | Point=(4.994, 4.003)
+  Hit #  3: Angle= -99.00° | Distance=0.797m | Point=(5.275, 4.013)
+  Hit #  4: Angle= -81.00° | Distance=0.794m | Point=(5.524, 4.015)
+  Hit #  5: Angle= -63.00° | Distance=0.893m | Point=(5.805, 4.005)
+
+
+--- Scan at 2026-01-07 20:30:13.096 ---
+Robot Pose: x=5.400m, y=4.600m, theta=-90.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=-135.00° | Distance=0.840m | Point=(4.806, 4.006)
+  Hit #  2: Angle=-117.00° | Distance=0.683m | Point=(5.090, 3.992)
+  Hit #  3: Angle= -99.00° | Distance=0.596m | Point=(5.307, 4.011)
+  Hit #  4: Angle= -81.00° | Distance=0.593m | Point=(5.493, 4.014)
+  Hit #  5: Angle= -63.00° | Distance=0.681m | Point=(5.709, 3.993)
+  Hit #  6: Angle= -45.00° | Distance=0.852m | Point=(6.002, 3.998)
+
+
+--- Scan at 2026-01-07 20:30:13.353 ---
+Robot Pose: x=5.600m, y=4.600m, theta=0.0°
+Total Hits: 4
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=  -9.00° | Distance=0.411m | Point=(6.006, 4.536)
+  Hit #  2: Angle=   9.00° | Distance=0.402m | Point=(5.997, 4.663)
+  Hit #  3: Angle=  27.00° | Distance=0.421m | Point=(5.975, 4.791)
+  Hit #  4: Angle=  45.00° | Distance=0.572m | Point=(6.004, 5.004)
+
+
+--- Scan at 2026-01-07 20:30:13.696 ---
+Robot Pose: x=5.600m, y=4.400m, theta=-90.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=-135.00° | Distance=0.553m | Point=(5.209, 4.009)
+  Hit #  2: Angle=-117.00° | Distance=0.459m | Point=(5.392, 3.991)
+  Hit #  3: Angle= -99.00° | Distance=0.372m | Point=(5.542, 4.032)
+  Hit #  4: Angle= -81.00° | Distance=0.410m | Point=(5.664, 3.995)
+  Hit #  5: Angle= -63.00° | Distance=0.452m | Point=(5.805, 3.997)
+  Hit #  6: Angle= -45.00° | Distance=0.556m | Point=(5.993, 4.007)
+
+
+--- Scan at 2026-01-07 20:30:14.688 ---
+Robot Pose: x=5.400m, y=4.400m, theta=180.0°
+Total Hits: 4
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= 171.00° | Distance=1.917m | Point=(3.506, 4.700)
+  Hit #  2: Angle= 189.00° | Distance=1.917m | Point=(3.507, 4.100)
+  Hit #  3: Angle= 207.00° | Distance=0.861m | Point=(4.633, 4.009)
+  Hit #  4: Angle= 225.00° | Distance=0.581m | Point=(4.989, 3.989)
+
+
+--- Scan at 2026-01-07 20:30:14.937 ---
+Robot Pose: x=5.200m, y=4.400m, theta=180.0°
+Total Hits: 5
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= 153.00° | Distance=1.895m | Point=(3.512, 5.260)
+  Hit #  2: Angle= 171.00° | Distance=1.716m | Point=(3.506, 4.668)
+  Hit #  3: Angle= 189.00° | Distance=1.715m | Point=(3.506, 4.132)
+  Hit #  4: Angle= 207.00° | Distance=0.882m | Point=(4.414, 4.000)
+  Hit #  5: Angle= 225.00° | Distance=0.566m | Point=(4.800, 4.000)
+
+
+--- Scan at 2026-01-07 20:30:15.141 ---
+Robot Pose: x=5.000m, y=4.400m, theta=180.0°
+Total Hits: 5
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= 153.00° | Distance=1.670m | Point=(3.512, 5.158)
+  Hit #  2: Angle= 171.00° | Distance=1.534m | Point=(3.485, 4.640)
+  Hit #  3: Angle= 189.00° | Distance=1.525m | Point=(3.494, 4.161)
+  Hit #  4: Angle= 207.00° | Distance=0.881m | Point=(4.215, 4.000)
+  Hit #  5: Angle= 225.00° | Distance=0.567m | Point=(4.599, 3.999)
+
+
+--- Scan at 2026-01-07 20:30:15.343 ---
+Robot Pose: x=4.800m, y=4.400m, theta=180.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= 135.00° | Distance=1.827m | Point=(3.508, 5.692)
+  Hit #  2: Angle= 153.00° | Distance=1.481m | Point=(3.481, 5.072)
+  Hit #  3: Angle= 171.00° | Distance=1.318m | Point=(3.499, 4.606)
+  Hit #  4: Angle= 189.00° | Distance=1.322m | Point=(3.494, 4.193)
+  Hit #  5: Angle= 207.00° | Distance=0.875m | Point=(4.021, 4.003)
+  Hit #  6: Angle= 225.00° | Distance=0.577m | Point=(4.392, 3.992)
+
+
+--- Scan at 2026-01-07 20:30:15.540 ---
+Robot Pose: x=4.600m, y=4.400m, theta=180.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= 135.00° | Distance=1.556m | Point=(3.500, 5.500)
+  Hit #  2: Angle= 153.00° | Distance=1.225m | Point=(3.509, 4.956)
+  Hit #  3: Angle= 171.00° | Distance=1.127m | Point=(3.487, 4.576)
+  Hit #  4: Angle= 189.00° | Distance=1.107m | Point=(3.506, 4.227)
+  Hit #  5: Angle= 207.00° | Distance=0.898m | Point=(3.800, 3.993)
+  Hit #  6: Angle= 225.00° | Distance=0.584m | Point=(4.187, 3.987)
+
+
+--- Scan at 2026-01-07 20:30:15.802 ---
+Robot Pose: x=4.600m, y=4.600m, theta=90.0°
+Total Hits: 2
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=  45.00° | Distance=1.983m | Point=(6.003, 6.003)
+  Hit #  2: Angle= 135.00° | Distance=1.550m | Point=(3.504, 5.696)
+
+
+--- Scan at 2026-01-07 20:30:16.024 ---
+Robot Pose: x=4.600m, y=4.800m, theta=90.0°
+Total Hits: 2
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=  45.00° | Distance=1.986m | Point=(6.005, 6.205)
+  Hit #  2: Angle= 135.00° | Distance=1.565m | Point=(3.493, 5.907)
+
+
+--- Scan at 2026-01-07 20:30:16.251 ---
+Robot Pose: x=4.600m, y=5.000m, theta=90.0°
+Total Hits: 2
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=  45.00° | Distance=1.976m | Point=(5.998, 6.398)
+  Hit #  2: Angle= 135.00° | Distance=1.572m | Point=(3.488, 6.112)
+
+
+--- Scan at 2026-01-07 20:30:16.475 ---
+Robot Pose: x=4.600m, y=5.200m, theta=90.0°
+Total Hits: 4
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=  45.00° | Distance=1.969m | Point=(5.992, 6.592)
+  Hit #  2: Angle=  81.00° | Distance=1.821m | Point=(4.885, 6.999)
+  Hit #  3: Angle=  99.00° | Distance=1.842m | Point=(4.312, 7.020)
+  Hit #  4: Angle= 135.00° | Distance=1.547m | Point=(3.506, 6.294)
+
+
+--- Scan at 2026-01-07 20:30:16.707 ---
+Robot Pose: x=4.600m, y=5.400m, theta=90.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=  45.00° | Distance=1.979m | Point=(5.999, 6.799)
+  Hit #  2: Angle=  63.00° | Distance=1.809m | Point=(5.421, 7.012)
+  Hit #  3: Angle=  81.00° | Distance=1.629m | Point=(4.855, 7.009)
+  Hit #  4: Angle=  99.00° | Distance=1.620m | Point=(4.347, 7.000)
+  Hit #  5: Angle= 117.00° | Distance=1.809m | Point=(3.779, 7.011)
+  Hit #  6: Angle= 135.00° | Distance=1.542m | Point=(3.510, 6.490)
+
+
+--- Scan at 2026-01-07 20:30:16.899 ---
+Robot Pose: x=4.800m, y=5.400m, theta=0.0°
+Total Hits: 5
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= -27.00° | Distance=1.351m | Point=(6.004, 4.787)
+  Hit #  2: Angle=  -9.00° | Distance=1.205m | Point=(5.990, 5.211)
+  Hit #  3: Angle=   9.00° | Distance=1.216m | Point=(6.001, 5.590)
+  Hit #  4: Angle=  27.00° | Distance=1.341m | Point=(5.995, 6.009)
+  Hit #  5: Angle=  45.00° | Distance=1.704m | Point=(6.005, 6.605)
+
+
+--- Scan at 2026-01-07 20:30:18.507 ---
+Robot Pose: x=4.600m, y=5.400m, theta=180.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= 135.00° | Distance=1.573m | Point=(3.488, 6.512)
+  Hit #  2: Angle= 153.00° | Distance=1.253m | Point=(3.484, 5.969)
+  Hit #  3: Angle= 171.00° | Distance=1.105m | Point=(3.509, 5.573)
+  Hit #  4: Angle= 189.00° | Distance=1.126m | Point=(3.487, 5.224)
+  Hit #  5: Angle= 207.00° | Distance=1.229m | Point=(3.505, 4.842)
+  Hit #  6: Angle= 225.00° | Distance=1.565m | Point=(3.494, 4.294)
+
+
+--- Scan at 2026-01-07 20:30:18.703 ---
+Robot Pose: x=4.400m, y=5.400m, theta=180.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= 135.00° | Distance=1.292m | Point=(3.487, 6.313)
+  Hit #  2: Angle= 153.00° | Distance=1.016m | Point=(3.495, 5.861)
+  Hit #  3: Angle= 171.00° | Distance=0.916m | Point=(3.495, 5.543)
+  Hit #  4: Angle= 189.00° | Distance=0.899m | Point=(3.512, 5.259)
+  Hit #  5: Angle= 207.00° | Distance=1.016m | Point=(3.495, 4.939)
+  Hit #  6: Angle= 225.00° | Distance=1.282m | Point=(3.494, 4.494)
+
+
+--- Scan at 2026-01-07 20:30:18.912 ---
+Robot Pose: x=4.200m, y=5.400m, theta=180.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= 135.00° | Distance=0.987m | Point=(3.502, 6.098)
+  Hit #  2: Angle= 153.00° | Distance=0.804m | Point=(3.483, 5.765)
+  Hit #  3: Angle= 171.00° | Distance=0.702m | Point=(3.506, 5.510)
+  Hit #  4: Angle= 189.00° | Distance=0.696m | Point=(3.513, 5.291)
+  Hit #  5: Angle= 207.00° | Distance=0.793m | Point=(3.493, 5.040)
+  Hit #  6: Angle= 225.00° | Distance=0.989m | Point=(3.501, 4.701)
+
+
+--- Scan at 2026-01-07 20:30:19.143 ---
+Robot Pose: x=4.000m, y=5.400m, theta=180.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= 135.00° | Distance=0.717m | Point=(3.493, 5.907)
+  Hit #  2: Angle= 153.00° | Distance=0.552m | Point=(3.508, 5.651)
+  Hit #  3: Angle= 171.00° | Distance=0.518m | Point=(3.488, 5.481)
+  Hit #  4: Angle= 189.00° | Distance=0.507m | Point=(3.499, 5.321)
+  Hit #  5: Angle= 207.00° | Distance=0.557m | Point=(3.504, 5.147)
+  Hit #  6: Angle= 225.00° | Distance=0.718m | Point=(3.493, 4.893)
+
+
+--- Scan at 2026-01-07 20:30:19.774 ---
+Robot Pose: x=4.200m, y=5.400m, theta=0.0°
+Total Hits: 3
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= -45.00° | Distance=1.979m | Point=(5.599, 4.001)
+  Hit #  2: Angle=  -9.00° | Distance=1.828m | Point=(6.006, 5.114)
+  Hit #  3: Angle=   9.00° | Distance=1.830m | Point=(6.008, 5.686)
+
+
+--- Scan at 2026-01-07 20:30:20.033 ---
+Robot Pose: x=4.400m, y=5.400m, theta=0.0°
+Total Hits: 5
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= -45.00° | Distance=1.982m | Point=(5.802, 3.998)
+  Hit #  2: Angle= -27.00° | Distance=1.786m | Point=(5.991, 4.589)
+  Hit #  3: Angle=  -9.00° | Distance=1.612m | Point=(5.992, 5.148)
+  Hit #  4: Angle=   9.00° | Distance=1.623m | Point=(6.003, 5.654)
+  Hit #  5: Angle=  27.00° | Distance=1.789m | Point=(5.994, 6.212)
+
+
+--- Scan at 2026-01-07 20:30:20.306 ---
+Robot Pose: x=4.600m, y=5.400m, theta=0.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= -45.00° | Distance=1.980m | Point=(6.000, 4.000)
+  Hit #  2: Angle= -27.00° | Distance=1.569m | Point=(5.998, 4.688)
+  Hit #  3: Angle=  -9.00° | Distance=1.420m | Point=(6.003, 5.178)
+  Hit #  4: Angle=   9.00° | Distance=1.407m | Point=(5.990, 5.620)
+  Hit #  5: Angle=  27.00° | Distance=1.550m | Point=(5.981, 6.104)
+  Hit #  6: Angle=  45.00° | Distance=1.984m | Point=(6.003, 6.803)
+
+
+--- Scan at 2026-01-07 20:30:20.543 ---
+Robot Pose: x=4.800m, y=5.400m, theta=0.0°
+Total Hits: 5
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= -27.00° | Distance=1.357m | Point=(6.009, 4.784)
+  Hit #  2: Angle=  -9.00° | Distance=1.229m | Point=(6.014, 5.208)
+  Hit #  3: Angle=   9.00° | Distance=1.213m | Point=(5.998, 5.590)
+  Hit #  4: Angle=  27.00° | Distance=1.356m | Point=(6.008, 6.016)
+  Hit #  5: Angle=  45.00° | Distance=1.704m | Point=(6.005, 6.605)
+
+
+--- Scan at 2026-01-07 20:30:20.894 ---
+Robot Pose: x=5.000m, y=5.400m, theta=0.0°
+Total Hits: 5
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= -27.00° | Distance=1.129m | Point=(6.006, 4.887)
+  Hit #  2: Angle=  -9.00° | Distance=1.022m | Point=(6.010, 5.240)
+  Hit #  3: Angle=   9.00° | Distance=1.014m | Point=(6.001, 5.559)
+  Hit #  4: Angle=  27.00° | Distance=1.137m | Point=(6.013, 5.916)
+  Hit #  5: Angle=  45.00° | Distance=1.407m | Point=(5.995, 6.395)
+
+
+--- Scan at 2026-01-07 20:30:21.155 ---
+Robot Pose: x=5.200m, y=5.400m, theta=0.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= -45.00° | Distance=1.123m | Point=(5.994, 4.606)
+  Hit #  2: Angle= -27.00° | Distance=0.895m | Point=(5.998, 4.994)
+  Hit #  3: Angle=  -9.00° | Distance=0.820m | Point=(6.010, 5.272)
+  Hit #  4: Angle=   9.00° | Distance=0.815m | Point=(6.005, 5.528)
+  Hit #  5: Angle=  27.00° | Distance=0.905m | Point=(6.006, 5.811)
+  Hit #  6: Angle=  45.00° | Distance=1.111m | Point=(5.986, 6.186)
+
+
+--- Scan at 2026-01-07 20:30:21.893 ---
+Robot Pose: x=5.200m, y=5.200m, theta=-90.0°
+Total Hits: 5
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=-135.00° | Distance=1.695m | Point=(4.001, 4.001)
+  Hit #  2: Angle=-117.00° | Distance=1.334m | Point=(4.595, 4.012)
+  Hit #  3: Angle= -99.00° | Distance=1.200m | Point=(5.012, 4.015)
+  Hit #  4: Angle= -81.00° | Distance=1.214m | Point=(5.390, 4.001)
+  Hit #  5: Angle= -63.00° | Distance=1.364m | Point=(5.819, 3.985)
+
+
+--- Scan at 2026-01-07 20:30:22.236 ---
+Robot Pose: x=5.000m, y=5.200m, theta=180.0°
+Total Hits: 5
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= 153.00° | Distance=1.683m | Point=(3.500, 5.964)
+  Hit #  2: Angle= 171.00° | Distance=1.541m | Point=(3.478, 5.441)
+  Hit #  3: Angle= 189.00° | Distance=1.514m | Point=(3.504, 4.963)
+  Hit #  4: Angle= 207.00° | Distance=1.675m | Point=(3.507, 4.439)
+  Hit #  5: Angle= 225.00° | Distance=1.700m | Point=(3.798, 3.998)
+
+
+--- Scan at 2026-01-07 20:30:22.494 ---
+Robot Pose: x=4.800m, y=5.200m, theta=180.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= 135.00° | Distance=1.836m | Point=(3.502, 6.498)
+  Hit #  2: Angle= 153.00° | Distance=1.463m | Point=(3.497, 5.864)
+  Hit #  3: Angle= 171.00° | Distance=1.320m | Point=(3.496, 5.407)
+  Hit #  4: Angle= 189.00° | Distance=1.305m | Point=(3.511, 4.996)
+  Hit #  5: Angle= 207.00° | Distance=1.437m | Point=(3.520, 4.548)
+  Hit #  6: Angle= 225.00° | Distance=1.703m | Point=(3.596, 3.996)
+
+
+--- Scan at 2026-01-07 20:30:22.838 ---
+Robot Pose: x=4.800m, y=5.000m, theta=-90.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=-135.00° | Distance=1.412m | Point=(3.801, 4.001)
+  Hit #  2: Angle=-117.00° | Distance=1.137m | Point=(4.284, 3.987)
+  Hit #  3: Angle= -99.00° | Distance=0.988m | Point=(4.645, 4.024)
+  Hit #  4: Angle= -81.00° | Distance=1.016m | Point=(4.959, 3.996)
+  Hit #  5: Angle= -63.00° | Distance=1.122m | Point=(5.309, 4.000)
+  Hit #  6: Angle= -45.00° | Distance=1.434m | Point=(5.814, 3.986)
+
+
+--- Scan at 2026-01-07 20:30:23.072 ---
+Robot Pose: x=4.800m, y=4.800m, theta=-90.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=-135.00° | Distance=1.126m | Point=(4.004, 4.004)
+  Hit #  2: Angle=-117.00° | Distance=0.907m | Point=(4.388, 3.992)
+  Hit #  3: Angle= -99.00° | Distance=0.795m | Point=(4.676, 4.015)
+  Hit #  4: Angle= -81.00° | Distance=0.827m | Point=(4.929, 3.983)
+  Hit #  5: Angle= -63.00° | Distance=0.883m | Point=(5.201, 4.013)
+  Hit #  6: Angle= -45.00° | Distance=1.134m | Point=(5.602, 3.998)
+
+
+--- Scan at 2026-01-07 20:30:23.609 ---
+Robot Pose: x=4.800m, y=5.000m, theta=90.0°
+Total Hits: 2
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=  45.00° | Distance=1.706m | Point=(6.006, 6.206)
+  Hit #  2: Angle= 135.00° | Distance=1.826m | Point=(3.509, 6.291)
+
+
+--- Scan at 2026-01-07 20:30:23.944 ---
+Robot Pose: x=4.800m, y=5.200m, theta=90.0°
+Total Hits: 4
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=  45.00° | Distance=1.697m | Point=(6.000, 6.400)
+  Hit #  2: Angle=  81.00° | Distance=1.815m | Point=(5.084, 6.993)
+  Hit #  3: Angle=  99.00° | Distance=1.833m | Point=(4.513, 7.010)
+  Hit #  4: Angle= 135.00° | Distance=1.841m | Point=(3.498, 6.502)
+
+
+--- Scan at 2026-01-07 20:30:24.144 ---
+Robot Pose: x=4.800m, y=5.400m, theta=90.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=  45.00° | Distance=1.692m | Point=(5.996, 6.596)
+  Hit #  2: Angle=  63.00° | Distance=1.800m | Point=(5.617, 7.003)
+  Hit #  3: Angle=  81.00° | Distance=1.608m | Point=(5.052, 6.989)
+  Hit #  4: Angle=  99.00° | Distance=1.631m | Point=(4.545, 7.010)
+  Hit #  5: Angle= 117.00° | Distance=1.801m | Point=(3.982, 7.005)
+  Hit #  6: Angle= 135.00° | Distance=1.848m | Point=(3.494, 6.706)
+
+
+--- Scan at 2026-01-07 20:30:24.337 ---
+Robot Pose: x=4.800m, y=5.600m, theta=90.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=  45.00° | Distance=1.700m | Point=(6.002, 6.802)
+  Hit #  2: Angle=  63.00° | Distance=1.555m | Point=(5.506, 6.986)
+  Hit #  3: Angle=  81.00° | Distance=1.406m | Point=(5.020, 6.988)
+  Hit #  4: Angle=  99.00° | Distance=1.418m | Point=(4.578, 7.001)
+  Hit #  5: Angle= 117.00° | Distance=1.577m | Point=(4.084, 7.005)
+  Hit #  6: Angle= 135.00° | Distance=1.839m | Point=(3.500, 6.900)
+
+
+--- Scan at 2026-01-07 20:30:24.532 ---
+Robot Pose: x=4.800m, y=5.800m, theta=90.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=  45.00° | Distance=1.699m | Point=(6.001, 7.001)
+  Hit #  2: Angle=  63.00° | Distance=1.343m | Point=(5.410, 6.997)
+  Hit #  3: Angle=  81.00° | Distance=1.226m | Point=(4.992, 7.011)
+  Hit #  4: Angle=  99.00° | Distance=1.210m | Point=(4.611, 6.995)
+  Hit #  5: Angle= 117.00° | Distance=1.345m | Point=(4.189, 6.998)
+  Hit #  6: Angle= 135.00° | Distance=1.691m | Point=(3.604, 6.996)
+
+
+--- Scan at 2026-01-07 20:30:24.761 ---
+Robot Pose: x=4.800m, y=6.000m, theta=90.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=  45.00° | Distance=1.418m | Point=(5.803, 7.003)
+  Hit #  2: Angle=  63.00° | Distance=1.126m | Point=(5.311, 7.003)
+  Hit #  3: Angle=  81.00° | Distance=1.009m | Point=(4.958, 6.997)
+  Hit #  4: Angle=  99.00° | Distance=1.003m | Point=(4.643, 6.991)
+  Hit #  5: Angle= 117.00° | Distance=1.126m | Point=(4.289, 7.003)
+  Hit #  6: Angle= 135.00° | Distance=1.420m | Point=(3.796, 7.004)
+
+
+--- Scan at 2026-01-07 20:30:24.946 ---
+Robot Pose: x=4.800m, y=6.200m, theta=90.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=  45.00° | Distance=1.121m | Point=(5.592, 6.992)
+  Hit #  2: Angle=  63.00° | Distance=0.892m | Point=(5.205, 6.994)
+  Hit #  3: Angle=  81.00° | Distance=0.796m | Point=(4.925, 6.986)
+  Hit #  4: Angle=  99.00° | Distance=0.829m | Point=(4.670, 7.019)
+  Hit #  5: Angle= 117.00° | Distance=0.896m | Point=(4.393, 6.998)
+  Hit #  6: Angle= 135.00° | Distance=1.131m | Point=(4.000, 7.000)
+
+
+--- Scan at 2026-01-07 20:30:25.146 ---
+Robot Pose: x=4.800m, y=6.400m, theta=90.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=  45.00° | Distance=0.845m | Point=(5.397, 6.997)
+  Hit #  2: Angle=  63.00° | Distance=0.674m | Point=(5.106, 7.001)
+  Hit #  3: Angle=  81.00° | Distance=0.626m | Point=(4.898, 7.018)
+  Hit #  4: Angle=  99.00° | Distance=0.629m | Point=(4.702, 7.021)
+  Hit #  5: Angle= 117.00° | Distance=0.652m | Point=(4.504, 6.981)
+  Hit #  6: Angle= 135.00° | Distance=0.849m | Point=(4.200, 7.000)
+
+
+--- Scan at 2026-01-07 20:30:25.343 ---
+Robot Pose: x=4.800m, y=6.600m, theta=90.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=  45.00° | Distance=0.566m | Point=(5.200, 7.000)
+  Hit #  2: Angle=  63.00° | Distance=0.456m | Point=(5.007, 7.006)
+  Hit #  3: Angle=  81.00° | Distance=0.413m | Point=(4.865, 7.008)
+  Hit #  4: Angle=  99.00° | Distance=0.410m | Point=(4.736, 7.005)
+  Hit #  5: Angle= 117.00° | Distance=0.432m | Point=(4.604, 6.985)
+  Hit #  6: Angle= 135.00° | Distance=0.556m | Point=(4.407, 6.993)
+
+
+--- Scan at 2026-01-07 20:30:25.660 ---
+Robot Pose: x=5.000m, y=6.600m, theta=0.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= -45.00° | Distance=1.439m | Point=(6.017, 5.583)
+  Hit #  2: Angle= -27.00° | Distance=1.123m | Point=(6.001, 6.090)
+  Hit #  3: Angle=  -9.00° | Distance=1.013m | Point=(6.001, 6.442)
+  Hit #  4: Angle=   9.00° | Distance=1.028m | Point=(6.015, 6.761)
+  Hit #  5: Angle=  27.00° | Distance=0.890m | Point=(5.793, 7.004)
+  Hit #  6: Angle=  45.00° | Distance=0.567m | Point=(5.401, 7.001)
+
+
+--- Scan at 2026-01-07 20:30:25.907 ---
+Robot Pose: x=5.200m, y=6.600m, theta=0.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= -45.00° | Distance=1.140m | Point=(6.006, 5.794)
+  Hit #  2: Angle= -27.00° | Distance=0.894m | Point=(5.997, 6.194)
+  Hit #  3: Angle=  -9.00° | Distance=0.807m | Point=(5.997, 6.474)
+  Hit #  4: Angle=   9.00° | Distance=0.828m | Point=(6.018, 6.729)
+  Hit #  5: Angle=  27.00° | Distance=0.897m | Point=(5.999, 7.007)
+  Hit #  6: Angle=  45.00° | Distance=0.555m | Point=(5.592, 6.992)
+
+
+--- Scan at 2026-01-07 20:30:26.138 ---
+Robot Pose: x=5.400m, y=6.600m, theta=0.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= -45.00° | Distance=0.845m | Point=(5.998, 6.002)
+  Hit #  2: Angle= -27.00° | Distance=0.673m | Point=(6.000, 6.295)
+  Hit #  3: Angle=  -9.00° | Distance=0.618m | Point=(6.011, 6.503)
+  Hit #  4: Angle=   9.00° | Distance=0.591m | Point=(5.984, 6.692)
+  Hit #  5: Angle=  27.00° | Distance=0.686m | Point=(6.011, 6.911)
+  Hit #  6: Angle=  45.00° | Distance=0.548m | Point=(5.787, 6.987)
+
+
+--- Scan at 2026-01-07 20:30:26.379 ---
+Robot Pose: x=5.600m, y=6.600m, theta=0.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= -45.00° | Distance=0.556m | Point=(5.993, 6.207)
+  Hit #  2: Angle= -27.00° | Distance=0.440m | Point=(5.992, 6.400)
+  Hit #  3: Angle=  -9.00° | Distance=0.402m | Point=(5.998, 6.537)
+  Hit #  4: Angle=   9.00° | Distance=0.411m | Point=(6.006, 6.664)
+  Hit #  5: Angle=  27.00° | Distance=0.449m | Point=(6.000, 6.804)
+  Hit #  6: Angle=  45.00° | Distance=0.581m | Point=(6.011, 7.011)
+
+
+--- Scan at 2026-01-07 20:30:26.653 ---
+Robot Pose: x=5.400m, y=6.600m, theta=180.0°
+Total Hits: 4
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= 135.00° | Distance=0.569m | Point=(4.998, 7.002)
+  Hit #  2: Angle= 153.00° | Distance=0.882m | Point=(4.614, 7.001)
+  Hit #  3: Angle= 171.00° | Distance=1.920m | Point=(3.504, 6.900)
+  Hit #  4: Angle= 189.00° | Distance=1.917m | Point=(3.507, 6.300)
+
+
+--- Scan at 2026-01-07 20:30:27.035 ---
+Robot Pose: x=5.200m, y=6.600m, theta=180.0°
+Total Hits: 5
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= 135.00° | Distance=0.561m | Point=(4.804, 6.996)
+  Hit #  2: Angle= 153.00° | Distance=0.879m | Point=(4.417, 6.999)
+  Hit #  3: Angle= 171.00° | Distance=1.719m | Point=(3.502, 6.869)
+  Hit #  4: Angle= 189.00° | Distance=1.718m | Point=(3.504, 6.331)
+  Hit #  5: Angle= 207.00° | Distance=1.887m | Point=(3.519, 5.743)
+
+
+--- Scan at 2026-01-07 20:30:27.220 ---
+Robot Pose: x=5.000m, y=6.600m, theta=180.0°
+Total Hits: 5
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= 135.00° | Distance=0.550m | Point=(4.611, 6.989)
+  Hit #  2: Angle= 153.00° | Distance=0.872m | Point=(4.223, 6.996)
+  Hit #  3: Angle= 171.00° | Distance=1.525m | Point=(3.494, 6.839)
+  Hit #  4: Angle= 189.00° | Distance=1.513m | Point=(3.506, 6.363)
+  Hit #  5: Angle= 207.00° | Distance=1.674m | Point=(3.508, 5.840)
+
+
+--- Scan at 2026-01-07 20:30:27.403 ---
+Robot Pose: x=4.800m, y=6.600m, theta=180.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= 135.00° | Distance=0.574m | Point=(4.394, 7.006)
+  Hit #  2: Angle= 153.00° | Distance=0.887m | Point=(4.009, 7.003)
+  Hit #  3: Angle= 171.00° | Distance=1.301m | Point=(3.515, 6.804)
+  Hit #  4: Angle= 189.00° | Distance=1.309m | Point=(3.507, 6.395)
+  Hit #  5: Angle= 207.00° | Distance=1.458m | Point=(3.501, 5.938)
+  Hit #  6: Angle= 225.00° | Distance=1.841m | Point=(3.498, 5.298)
+
+
+--- Scan at 2026-01-07 20:30:27.601 ---
+Robot Pose: x=4.600m, y=6.600m, theta=180.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= 135.00° | Distance=0.544m | Point=(4.216, 6.984)
+  Hit #  2: Angle= 153.00° | Distance=0.870m | Point=(3.825, 6.995)
+  Hit #  3: Angle= 171.00° | Distance=1.124m | Point=(3.490, 6.776)
+  Hit #  4: Angle= 189.00° | Distance=1.111m | Point=(3.503, 6.426)
+  Hit #  5: Angle= 207.00° | Distance=1.236m | Point=(3.499, 6.039)
+  Hit #  6: Angle= 225.00° | Distance=1.540m | Point=(3.511, 5.511)
+
+
+--- Scan at 2026-01-07 20:30:27.803 ---
+Robot Pose: x=4.400m, y=6.600m, theta=180.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= 135.00° | Distance=0.551m | Point=(4.011, 6.989)
+  Hit #  2: Angle= 153.00° | Distance=0.884m | Point=(3.613, 7.001)
+  Hit #  3: Angle= 171.00° | Distance=0.909m | Point=(3.502, 6.742)
+  Hit #  4: Angle= 189.00° | Distance=0.909m | Point=(3.503, 6.458)
+  Hit #  5: Angle= 207.00° | Distance=1.016m | Point=(3.495, 6.139)
+  Hit #  6: Angle= 225.00° | Distance=1.283m | Point=(3.493, 5.693)
+
+
+--- Scan at 2026-01-07 20:30:27.995 ---
+Robot Pose: x=4.200m, y=6.600m, theta=180.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= 135.00° | Distance=0.566m | Point=(3.800, 7.000)
+  Hit #  2: Angle= 153.00° | Distance=0.796m | Point=(3.491, 6.961)
+  Hit #  3: Angle= 171.00° | Distance=0.720m | Point=(3.489, 6.713)
+  Hit #  4: Angle= 189.00° | Distance=0.717m | Point=(3.491, 6.488)
+  Hit #  5: Angle= 207.00° | Distance=0.790m | Point=(3.496, 6.241)
+  Hit #  6: Angle= 225.00° | Distance=0.987m | Point=(3.502, 5.902)
+
+
+--- Scan at 2026-01-07 20:30:28.180 ---
+Robot Pose: x=4.000m, y=6.600m, theta=180.0°
+Total Hits: 6
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= 135.00° | Distance=0.576m | Point=(3.593, 7.007)
+  Hit #  2: Angle= 153.00° | Distance=0.561m | Point=(3.500, 6.855)
+  Hit #  3: Angle= 171.00° | Distance=0.493m | Point=(3.513, 6.677)
+  Hit #  4: Angle= 189.00° | Distance=0.538m | Point=(3.469, 6.516)
+  Hit #  5: Angle= 207.00° | Distance=0.568m | Point=(3.494, 6.342)
+  Hit #  6: Angle= 225.00° | Distance=0.706m | Point=(3.500, 6.100)
+
+
+--- Scan at 2026-01-07 20:30:28.538 ---
+Robot Pose: x=4.000m, y=6.400m, theta=-90.0°
+Total Hits: 2
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=-135.00° | Distance=0.718m | Point=(3.492, 5.892)
+  Hit #  2: Angle=-117.00° | Distance=1.113m | Point=(3.495, 5.408)
+
+
+--- Scan at 2026-01-07 20:30:28.859 ---
+Robot Pose: x=4.000m, y=6.200m, theta=-90.0°
+Total Hits: 2
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=-135.00° | Distance=0.707m | Point=(3.500, 5.700)
+  Hit #  2: Angle=-117.00° | Distance=1.117m | Point=(3.493, 5.205)
+
+
+--- Scan at 2026-01-07 20:30:29.102 ---
+Robot Pose: x=4.000m, y=6.000m, theta=-90.0°
+Total Hits: 2
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=-135.00° | Distance=0.721m | Point=(3.491, 5.491)
+  Hit #  2: Angle=-117.00° | Distance=1.097m | Point=(3.502, 5.023)
+
+
+--- Scan at 2026-01-07 20:30:29.779 ---
+Robot Pose: x=4.200m, y=6.000m, theta=0.0°
+Total Hits: 3
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=  -9.00° | Distance=1.821m | Point=(5.999, 5.715)
+  Hit #  2: Angle=   9.00° | Distance=1.807m | Point=(5.985, 6.283)
+  Hit #  3: Angle=  45.00° | Distance=1.432m | Point=(5.213, 7.013)
+
+
+--- Scan at 2026-01-07 20:30:30.231 ---
+Robot Pose: x=4.200m, y=5.800m, theta=-90.0°
+Total Hits: 4
+--------------------------------------------------------------------------------
+  Hit #  1: Angle=-135.00° | Distance=0.998m | Point=(3.494, 5.094)
+  Hit #  2: Angle=-117.00° | Distance=1.549m | Point=(3.497, 4.420)
+  Hit #  3: Angle= -99.00° | Distance=1.814m | Point=(3.916, 4.009)
+  Hit #  4: Angle= -81.00° | Distance=1.816m | Point=(4.484, 4.007)
+
+
+--- Scan at 2026-01-07 20:30:30.798 ---
+Robot Pose: x=4.400m, y=5.800m, theta=0.0°
+Total Hits: 5
+--------------------------------------------------------------------------------
+  Hit #  1: Angle= -27.00° | Distance=1.808m | Point=(6.011, 4.979)
+  Hit #  2: Angle=  -9.00° | Distance=1.631m | Point=(6.011, 5.545)
+  Hit #  3: Angle=   9.00° | Distance=1.617m | Point=(5.997, 6.053)
+  Hit #  4: Angle=  27.00° | Distance=1.797m | Point=(6.001, 6.616)
+  Hit #  5: Angle=  45.00° | Distance=1.703m | Point=(5.604, 7.004)
+
